@@ -29,7 +29,7 @@ In this example dataset, we have six columns: city ID, city name, state, country
 
 |id|city|state|country|longitude|latitude|
 |-|-|-|-|-|-|
-|1261481|New Dehli||IN|77.23|28.61|
+|1261481|New Delhi||IN|77.23|28.61|
 |1850147|Tokyo||JP|139.69|35.69|
 |2172517|Canberra||AU|149.13|-35.28|
 |2643743|London||GB|-0.13|51.51|
