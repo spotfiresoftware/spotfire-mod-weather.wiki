@@ -21,7 +21,7 @@ For information on how to get started with visualization mod development, [read 
 
 **Every mod handles missing, corrupted and/or inconsistent data in different ways. It is advised to always review how the data is visualized.**
 
-To make the Weather Mod work properly, the underlying data must be formatted in a certain way. It requires City ID, longitude, latitude as specified in the [OpenWeatherMap city data](https://openweathermap.org/find).
+To make this visualization work properly, the underlying data must be formatted in a certain way. It requires City ID, longitude, latitude as specified in the [OpenWeatherMap city data](https://openweathermap.org/find).
 
 # Setup
 
