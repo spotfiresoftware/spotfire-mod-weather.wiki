@@ -1,5 +1,7 @@
 This Mod for TIBCO Spotfire® can be used to provide live weather information and 7 days forecasts. In addition to instant weather information for a location, this visualization also provides toggleable temperature (°C or °F) in local time and current weather conditions like wind, humidity, visibility and weather description.
 
+<img src="https://community.tibco.com/servlet/rtaImage?eid=ka64z0000008Roa&feoid=00N4z000003259u&refid=0EM4z000005MpSK" alt="List Mod for TIBCO Spotfire®" width="60%">
+
 # Installation
 
 ## Opening the visualization in TIBCO Spotfire® Analyst
@@ -41,6 +43,8 @@ Weather mod can be configured to show the current weather conditions for a locat
 - Color By = city
 
 The end result will look something like this:
+
+<img src="https://community.tibco.com/servlet/rtaImage?eid=ka54z000000Cuk3&feoid=00N4z000003259m&refid=0EM4z000005MpTm" alt="List Mod for TIBCO Spotfire®" width="60%">
 
 # Configuration
 
