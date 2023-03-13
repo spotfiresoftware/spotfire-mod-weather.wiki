@@ -42,7 +42,7 @@ Weather mod can be configured to show the current weather conditions for a locat
 
 # Configuration
 
-## Getting a API Key
+## Getting an API Key
 
 An OpenWeatherMap API Key is required in order to query weather information from the service. [Create a new OpenWeatherMap account](https://home.openweathermap.org/users/sign_up) and select the appropriate plan as per your requirement. More information can be found on [how to start to work with OpenWeatherMap API](https://openweathermap.org/appid#start).
 
