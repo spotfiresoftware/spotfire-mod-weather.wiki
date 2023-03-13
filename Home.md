@@ -40,8 +40,6 @@ Weather mod can be configured to show the current weather conditions for a locat
 - City ID= id
 - Color By = city
 
-The end result will look something like this:
-
 # Configuration
 
 ## Getting a API Key
